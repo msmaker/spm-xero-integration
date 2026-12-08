@@ -58,7 +58,7 @@
         <update_guid_history>71ada67ac87103106ca821e154270f03:-867124869</update_guid_history>
     </sys_update_version>
     <sys_metadata_delete action="INSERT_OR_UPDATE">
-        <sys_audit_delete display_value="x_snc_spm_xero_i_0_xero_task.x_snc_spm_xero_i_0.xero_task_user">196970ac404203107f44fd0dea9e032c</sys_audit_delete>
+        <sys_audit_delete display_value="">196970ac404203107f44fd0dea9e032c</sys_audit_delete>
         <sys_class_name>sys_metadata_delete</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-07-09 16:45:36</sys_created_on>

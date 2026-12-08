@@ -58,7 +58,7 @@
         <update_guid_history>25e5051fbd601310c10e03fe75108a1c:626611942</update_guid_history>
     </sys_update_version>
     <sys_metadata_delete action="INSERT_OR_UPDATE">
-        <sys_audit_delete display_value="Xero OAuth Privider default_profile">25a4d15781e013107f4404c46a6ec167</sys_audit_delete>
+        <sys_audit_delete display_value="">25a4d15781e013107f4404c46a6ec167</sys_audit_delete>
         <sys_class_name>sys_metadata_delete</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-11-19 14:24:56</sys_created_on>

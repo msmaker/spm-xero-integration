@@ -8,10 +8,10 @@
                 <element inactive_on_update="false" label="Error" value="error"/>
             </choice>
         </element>
-        <element label="Idempotency key" max_length="128" name="idempotency_key" type="string"/>
         <element label="Xero time entry ID" max_length="100" name="xero_time_entry_id" type="string"/>
         <element label="Date" max_length="40" name="date" type="glide_date"/>
         <element attributes="edge_encryption_enabled=true,encode_utf8=false" label="Time card" max_length="32" name="time_card" reference="time_card" type="reference"/>
+        <element label="Idempotency key" max_length="128" name="idempotency_key" type="string"/>
         <element attributes="edge_encryption_enabled=true" label="Duration" max_length="40" name="duration" type="integer"/>
         <index name="index" unique="true">
             <element name="time_card"/>

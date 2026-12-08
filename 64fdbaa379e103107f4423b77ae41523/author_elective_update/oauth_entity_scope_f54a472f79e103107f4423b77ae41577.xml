@@ -62,7 +62,7 @@
         <update_guid_history>ad7d2e3ae97103108d8944699dd7bdad:1594079150</update_guid_history>
     </sys_update_version>
     <sys_metadata_delete action="INSERT_OR_UPDATE">
-        <sys_audit_delete display_value="accounting.invoices">787589e4408203107f44fd0dea9e03d1</sys_audit_delete>
+        <sys_audit_delete display_value="">787589e4408203107f44fd0dea9e03d1</sys_audit_delete>
         <sys_class_name>sys_metadata_delete</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-07-09 17:38:16</sys_created_on>

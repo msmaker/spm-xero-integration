@@ -108,7 +108,7 @@
         <update_guid_history>ad7d2e3a32710310664d47ca7013c9cd:221589145</update_guid_history>
     </sys_update_version>
     <sys_metadata_delete action="INSERT_OR_UPDATE">
-        <sys_audit_delete display_value="OLD Xero Tasks">e56970ac404203107f44fd0dea9e0353</sys_audit_delete>
+        <sys_audit_delete display_value="">e56970ac404203107f44fd0dea9e0353</sys_audit_delete>
         <sys_class_name>sys_metadata_delete</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-07-09 16:45:36</sys_created_on>

@@ -2,7 +2,7 @@
     <sys_dictionary action="INSERT_OR_UPDATE" element="xero_amount" table="x_snc_spm_xero_i_0_xero_project_task">
         <active>true</active>
         <array>false</array>
-        <attributes/>
+        <attributes>edge_encryption_enabled=true</attributes>
         <audit>false</audit>
         <calculation><![CDATA[(function calculatedFieldValue(current) {
 

@@ -2,7 +2,7 @@
     <sys_hub_flow action="INSERT_OR_UPDATE">
         <access>public</access>
         <acls/>
-        <active>false</active>
+        <active>true</active>
         <allow_high_security_roles>false</allow_high_security_roles>
         <annotation/>
         <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=12369412000,viewActivatedIn=naturalLanguage</attributes>
@@ -45,7 +45,7 @@
         <sys_scope display_value="SPM Xero Integration">64fdbaa379e103107f4423b77ae41523</sys_scope>
         <sys_update_name>sys_hub_flow_2ed5d244d83903107f440f1d30330701</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-11-23 23:43:18</sys_updated_on>
+        <sys_updated_on>2026-12-08 21:50:44</sys_updated_on>
         <type>flow</type>
         <updation_source/>
         <version>2</version>
@@ -612,7 +612,7 @@
     <sys_hub_flow action="UPDATE">
         <sys_id>2ed5d244d83903107f440f1d30330701</sys_id>
         <latest_snapshot>a0e5d244d83903107f440f1d3033079d</latest_snapshot>
-        <compiler_build>glide-australia-02-11-2026__patch5bw47-11-13-2026_11-18-2026_1916.zip</compiler_build>
+        <compiler_build>glide-australia-02-11-2026__patch2-hotfix2-06-18-2026_06-18-2026_2231.zip</compiler_build>
         <version_record/>
     </sys_hub_flow>
     <sys_flow_trigger_plan action="delete_multiple" query="plan_id=2ed5d244d83903107f440f1d30330701^sys_idNOT IN68e5d244d83903107f440f1d303307c2"/>
@@ -620,7 +620,7 @@
         <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
         <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"68e5d244d83903107f440f1d303307c2","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
         <plan_id>2ed5d244d83903107f440f1d30330701</plan_id>
-        <snapshot>c9370fb72b2813109748faa6fe91bf7d</snapshot>
+        <snapshot>af113421610913107f4402be48977841</snapshot>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-06-25 23:57:02</sys_created_on>
         <sys_domain>global</sys_domain>
