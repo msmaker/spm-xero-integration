@@ -10,8 +10,8 @@
         <bff_cookie_exchange_allowed>false</bff_cookie_exchange_allowed>
         <bind_token_to_session>false</bind_token_to_session>
         <certificate_url/>
-        <client_id>A1FFEB3858514A39ADFE0252857A5529</client_id>
-        <client_secret>﷞﷟﷒2ad79e075ce903107f446f895149278d﷬﷔1﷬﷭3SYYll5s4vGHYQJaP0Vk0g==B725ybJH9cUbRKzqf3HHecy2fWont9xlbq041V0rjggUsQ_xo-m__jMjxDcR9dZXOY1yHbaYLqTDL-dnSAfJwQ==﷮﷯</client_secret>
+        <client_id>28C9CA650A824A80AF03292CBC31EE43</client_id>
+        <client_secret>﷞﷟﷒2ad79e075ce903107f446f895149278d﷬﷔1﷬﷭obIx58l0OE_np60mn7uqmA==FMZxcRB9FnZjrVHca7ryow3NFKkbZmsLtpeny5nempeKOrmAEgqXXmXoZum2OZvnHoBlYTC4DKhrZvEfpmM6BQ==﷮﷯</client_secret>
         <client_type/>
         <client_uuid>76d8c3eb79e103107f4423b77ae41555</client_uuid>
         <code_challenge_method>S256</code_challenge_method>
@@ -30,7 +30,7 @@
         <only_rest_processor>false</only_rest_processor>
         <protocol_name/>
         <public_client>false</public_client>
-        <redirect_url>https://knvldev.service-now.com//oauth_redirect.do</redirect_url>
+        <redirect_url>https://nowlearning-nlinst04899392-3as4t-0001.lab.service-now.com/</redirect_url>
         <refresh_token_lifespan>8640000</refresh_token_lifespan>
         <refresh_token_url/>
         <restricted_binding>false</restricted_binding>
@@ -44,14 +44,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-06-24 14:25:23</sys_created_on>
         <sys_id>b6d8c3eb79e103107f4423b77ae41555</sys_id>
-        <sys_mod_count>9</sys_mod_count>
+        <sys_mod_count>11</sys_mod_count>
         <sys_name>Xero OAuth Provider</sys_name>
         <sys_package display_value="SPM Xero Integration" source="x_snc_spm_xero_i_0">64fdbaa379e103107f4423b77ae41523</sys_package>
         <sys_policy/>
         <sys_scope display_value="SPM Xero Integration">64fdbaa379e103107f4423b77ae41523</sys_scope>
         <sys_update_name>oauth_entity_b6d8c3eb79e103107f4423b77ae41555</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-08 21:54:35</sys_updated_on>
+        <sys_updated_on>2026-12-09 00:13:52</sys_updated_on>
         <token_format>opaque</token_format>
         <token_url>https://identity.xero.com/connect/token</token_url>
         <type>oauth_provider</type>
