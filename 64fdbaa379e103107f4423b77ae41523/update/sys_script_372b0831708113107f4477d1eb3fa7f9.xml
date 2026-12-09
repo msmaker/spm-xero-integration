@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>false</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>pm_project</collection>
+        <condition>current.state.changes() &amp;&amp; current.company.name == 'Konversational America'</condition>
+        <description>The OOTB close routine (Process State Change on pm_project) selects only pm_project_task and pm_project. This rule closes the tasks of class x_snc_spm_xero_i_0_xero_project_task with the state of the project.</description>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Xero - Close Xero tasks when project clo</name>
+        <order>200</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/) {
+    // Only projects of the Xero company. Other companies and projects without company are not touched.
+    if (current.company.getDisplayValue() !== 'Konversational America') {
+        return;
+    }
+    // Close the Xero tasks of a project that was closed (3 Closed Complete, 4 Closed Incomplete, 7 Closed Skipped).
+    // The OOTB close routine only selects pm_project_task and pm_project, so the Xero task class is skipped.
+    var closed = ['3', '4', '7'];
+    if (closed.indexOf(String(current.state)) === -1) {
+        return;
+    }
+    var task = new GlideRecord('x_snc_spm_xero_i_0_xero_project_task');
+    task.addQuery('top_task', current.getUniqueValue());
+    task.addActiveQuery();
+    task.query();
+    while (task.next()) {
+        task.setValue('state', current.getValue('state'));
+        task.update();
+    }
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 13:44:28</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>372b0831708113107f4477d1eb3fa7f9</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>Xero - Close Xero tasks when project clo</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="SPM Xero Integration" source="x_snc_spm_xero_i_0">64fdbaa379e103107f4423b77ae41523</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SPM Xero Integration">64fdbaa379e103107f4423b77ae41523</sys_scope>
+        <sys_update_name>sys_script_372b0831708113107f4477d1eb3fa7f9</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 15:37:27</sys_updated_on>
+        <template/>
+        <when>after</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=372b0831708113107f4477d1eb3fa7f9"/>
+</record_update>
